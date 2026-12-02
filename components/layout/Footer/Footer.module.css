@@ -5,29 +5,67 @@
 }
 
 .main {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr;
   align-items: center;
-  justify-content: center;
-  gap: clamp(28px, 5vw, 56px);
+  gap: 32px;
+}
+
+.zone,
+.info,
+.surprise {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.colTitle {
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.zoneQuestion {
+  color: var(--color-text-faint);
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.zoneButton {
+  margin-top: 10px;
+  padding: 10px 17px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.zoneButton:hover {
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  transform: translateY(-2px);
 }
 
 .logo {
   display: block;
   width: 90px;
   height: auto;
-  flex-shrink: 0;
+  margin-bottom: 14px;
   transition: transform 0.25s, filter 0.25s;
 }
 
 .logo:hover {
   transform: translateY(-3px);
   filter: drop-shadow(0 4px 10px rgba(196, 147, 63, 0.55));
-}
-
-.info {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
 }
 
 .description {
@@ -99,19 +137,27 @@
   color: var(--color-accent);
 }
 
+/* Tablet: brand on top, map and trick side by side below */
+@media (max-width: 991px) {
+  .main {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .info {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+}
+
 @media (max-width: 575px) {
   .footer {
     padding-top: 35px;
   }
 
   .main {
-    flex-direction: column;
-    gap: 18px;
-    text-align: center;
-  }
-
-  .info {
-    align-items: center;
+    grid-template-columns: 1fr;
+    gap: 36px;
   }
 
   .bottom {

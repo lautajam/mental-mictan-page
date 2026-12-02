@@ -1,0 +1,87 @@
+.trick {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  min-height: 56px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 56px;
+  border: 1px solid #d8d2c8;
+  border-radius: 6px;
+  background: #f3efe8;
+  color: #161313;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.red {
+  color: #c41230;
+}
+
+.thinking .card {
+  border-color: var(--color-gold);
+  background: repeating-linear-gradient(
+    45deg,
+    #2a1d12 0 4px,
+    #3a2a17 4px 8px
+  );
+  animation: float 0.8s ease-in-out infinite alternate;
+}
+
+.thinking .card:nth-child(even) {
+  animation-delay: 0.2s;
+}
+
+.message {
+  color: var(--color-text-faint);
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 14px 0 12px;
+  /* Fixed height so the footer doesn't jump between steps */
+  min-height: 38px;
+  max-width: 220px;
+}
+
+.button {
+  padding: 10px 17px;
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--color-gold-subtle);
+  border-color: var(--color-gold);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-6px);
+  }
+}

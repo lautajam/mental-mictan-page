@@ -1,0 +1,43 @@
+.map {
+  display: block;
+  width: 210px;
+  max-width: 100%;
+  height: auto;
+}
+
+.capital,
+.gba {
+  stroke: var(--color-gold);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  transition: fill 0.25s;
+}
+
+.capital {
+  fill: rgba(196, 147, 63, 0.3);
+}
+
+.gba {
+  fill: rgba(196, 147, 63, 0.12);
+}
+
+.capital:hover,
+.gba:hover {
+  fill: rgba(196, 147, 63, 0.48);
+}
+
+.label {
+  fill: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.river {
+  fill: #7a8a99;
+  font-size: 10px;
+  font-style: italic;
+  text-anchor: middle;
+}

@@ -36,6 +36,8 @@ export interface SiteConfig {
   whatsappNumber: string;
   siteName: string;
   googleReviewsUrl: string;
+  zoneWhatsAppMessage: string;
+  email: string;
   instagramUrl: string;
   youtubeUrl: string;
   facebookUrl: string;
