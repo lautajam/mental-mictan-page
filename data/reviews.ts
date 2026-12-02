@@ -38,5 +38,5 @@ export const reviewsSummary = {
   score: 5.0,
   // Número que aparece como "+N reseñas" (no hace falta que coincida
   // con la cantidad de cards que se muestran)
-  total: 3,
+  total: 50,
 };
