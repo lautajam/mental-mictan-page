@@ -44,23 +44,23 @@ export const siteConfig: SiteConfig = {
 
   // Botón "Contratar show" (barra de arriba), botón del inicio
   // y el ícono de WhatsApp del footer.
-  defaultWhatsAppMessage: `Hola, Mictan. Estoy interesado/a en contratar un show para un evento. Me gustaría recibir información sobre disponibilidad y presupuestos.`,
+  defaultWhatsAppMessage: `Hola, Mictan. Me gustaría contar con vos en mi evento. ¿Me pasás disponibilidad y presupuesto?`,
 
   // Botón "Preguntá por tu zona" del mapa (pie de página).
-  zoneWhatsAppMessage: `Hola, Mictan. Quería saber si trabajás en la zona de mi evento. Mi evento es en: `,
+  zoneWhatsAppMessage: `Hola, Mictan. Me gustaría traerte a mi evento y saber si trabajás en esa zona. El evento es en: `,
 
   // Botón "Hablemos de tu evento" que está debajo de las cards de shows.
-  showsWhatsAppMessage: `Hola, Mictan. Estoy interesado/a en conocer las propuestas de shows para mi evento. ¿Podrías asesorarme y enviarme información sobre disponibilidad y presupuesto?`,
+  showsWhatsAppMessage: `Hola, Mictan. Me gustaría charlar con vos para que estés en mi evento. ¿Me ayudás a elegir la propuesta indicada?`,
 
   // Botón "Contratar este show" dentro de cada show.
   // {show} = nombre del show elegido.
-  showHireWhatsAppMessage: `Hola, Mictan. Quiero consultar por el siguiente show: {show}.
+  showHireWhatsAppMessage: `Hola, Mictan. Me interesa contratar tu propuesta: {show}.
 
-Quisiera recibir más información sobre disponibilidad y presupuesto.`,
+¿Me pasás disponibilidad y presupuesto?`,
 
   // Formulario de contacto. Se completa con lo que escribe la persona.
   // {nombre} {telefono} {evento} {fecha} {mensaje}
-  contactFormWhatsAppMessage: `Hola, Mictan. Quisiera realizar una consulta.
+  contactFormWhatsAppMessage: `Hola, Mictan. Me interesa tener tu show en mi evento. Te dejo los datos.
 
 *Nombre:* {nombre}
 *Teléfono:* {telefono}
