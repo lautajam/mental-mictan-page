@@ -15,22 +15,31 @@
 
 .marquee {
   width: 100%;
-  overflow: hidden;
+  overflow-x: auto;
+  overflow-y: hidden;
   position: relative;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
   -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
   mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+
+.marquee::-webkit-scrollbar {
+  display: none;
+}
+
+.dragging {
+  cursor: grabbing;
 }
 
 .track {
   display: flex;
   align-items: center;
   width: max-content;
-  animation: scroll 35s linear infinite;
-  will-change: transform;
-}
-
-.marquee:hover .track {
-  animation-play-state: paused;
 }
 
 .logo {
@@ -60,15 +69,6 @@
   opacity: 1;
 }
 
-@keyframes scroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-25%);
-  }
-}
-
 @media (max-width: 767px) {
   .logo {
     width: 170px;
@@ -79,10 +79,6 @@
   .logo img {
     max-width: 135px;
     max-height: 65px;
-  }
-
-  .track {
-    animation-duration: 28s;
   }
 }
 

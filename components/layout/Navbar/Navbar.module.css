@@ -143,6 +143,10 @@
 }
 
 @media (max-width: 575px) {
+  :global(:root) {
+    --navbar-height: 61px;
+  }
+
   .logo {
     height: 40px;
     max-width: 145px;

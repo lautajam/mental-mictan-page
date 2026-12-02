@@ -16,7 +16,10 @@
 }
 
 .section {
+  /* Fills exactly the visible screen below the sticky navbar.
+     svh = viewport with mobile browser bars shown, so nothing peeks below. */
   min-height: calc(100vh - var(--navbar-height));
+  min-height: calc(100svh - var(--navbar-height));
   position: relative;
   display: flex;
   align-items: center;
@@ -102,10 +105,6 @@
 }
 
 @media (max-width: 575px) {
-  .section {
-    min-height: calc(90vh - 60px);
-  }
-
   .content {
     padding: 80px 18px;
   }
