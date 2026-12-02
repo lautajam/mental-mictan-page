@@ -106,6 +106,14 @@
   box-shadow: 0 6px 24px rgba(196, 147, 63, 0.14);
 }
 
+.copied {
+  color: var(--color-gold);
+  font-size: 12px;
+  margin-top: 10px;
+  /* Reserved height so nothing jumps when the notice shows up */
+  min-height: 18px;
+}
+
 .bottom {
   display: flex;
   align-items: center;
@@ -141,7 +149,8 @@
 @media (max-width: 991px) {
   .main {
     grid-template-columns: 1fr 1fr;
-    align-items: start;
+    /* The trick sits vertically centered next to the (taller) map column */
+    align-items: center;
   }
 
   .info {

@@ -44,7 +44,7 @@ export function MindTrick() {
       </div>
 
       <p className={styles.message} aria-live="polite">
-        {step === "pick" && "Pensá una carta."}
+        {step === "pick" && "Pensá en una de estas cartas."}
         {step === "thinking" && "Leyendo tu mente…"}
         {step === "reveal" && "Tu carta desapareció."}
       </p>
