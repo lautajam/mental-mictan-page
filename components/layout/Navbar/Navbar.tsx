@@ -57,6 +57,10 @@ export function Navbar() {
             </li>
           </ul>
 
+          <button className={`${styles.cta} ${styles.barCta}`} onClick={handleCta}>
+            Contratar show
+          </button>
+
           <button
             className={styles.toggle}
             aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
@@ -81,9 +85,6 @@ export function Navbar() {
               {link.label}
             </a>
           ))}
-          <button className={styles.mobileCta} onClick={handleCta}>
-            Contratar show
-          </button>
         </div>
       </nav>
     </header>

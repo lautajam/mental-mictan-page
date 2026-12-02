@@ -115,30 +115,42 @@
   color: var(--color-accent);
 }
 
-.mobileCta {
-  background: var(--color-accent);
-  color: #fff;
-  border: none;
-  border-radius: var(--radius-sm);
-  padding: 12px 17px;
-  font-size: 12px;
-  font-weight: 700;
-  text-align: center;
-  margin-top: 8px;
-  transition: background 0.2s;
+/* CTA shown in the bar itself (between logo and ☰) once the links collapse */
+.barCta {
+  display: none;
 }
 
-.mobileCta:hover {
-  background: var(--color-accent-hover);
-}
-
+/* Tighter spacing so the full menu still fits on small laptops / tablets */
 @media (max-width: 991px) {
+  .inner {
+    gap: 16px;
+  }
+
+  .nav {
+    gap: 20px;
+  }
+}
+
+/* Switch to the hamburger menu only when the links no longer fit */
+@media (max-width: 767px) {
   .nav {
     display: none;
   }
 
+  /* (logo)  [Contratar show]  [☰] */
+  .barCta {
+    display: block;
+  }
+
   .toggle {
     display: block;
+  }
+}
+
+@media (max-width: 380px) {
+  .barCta {
+    padding: 9px 12px;
+    font-size: 10px;
   }
 }
 

@@ -21,6 +21,8 @@
   min-height: calc(100vh - var(--navbar-height));
   min-height: calc(100svh - var(--navbar-height));
   position: relative;
+  /* Same offset as the other sections: "#inicio" lands at the very top of the page */
+  scroll-margin-top: var(--navbar-height);
   display: flex;
   align-items: center;
   justify-content: center;
