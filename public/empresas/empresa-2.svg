@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="64" viewBox="0 0 160 64">
+  <polygon points="22,20 30,32 22,44 14,32" fill="none" stroke="#9e9690" stroke-width="1.5"/>
+  <polygon points="22,25 27,32 22,39 17,32" fill="#9e9690"/>
+  <text x="42" y="28" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#f0ece8" letter-spacing="1">NEXO</text>
+  <text x="42" y="44" font-family="Arial,sans-serif" font-size="9" fill="#9e9690" letter-spacing="2">EVENTOS</text>
+</svg>

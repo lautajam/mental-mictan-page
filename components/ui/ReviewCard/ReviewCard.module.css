@@ -1,0 +1,89 @@
+.card {
+  height: 100%;
+  padding: 25px;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-gold-border);
+  box-shadow: 0 6px 30px rgba(196, 147, 63, 0.12), 0 2px 8px rgba(196, 147, 63, 0.07);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #453535;
+  color: var(--color-white);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.author {
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0 0 3px;
+}
+
+.date {
+  color: var(--color-text-faint);
+  font-size: 10px;
+  margin: 0;
+}
+
+.stars {
+  color: var(--color-stars);
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 13px;
+}
+
+.text {
+  color: var(--color-text-dim);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+  flex: 1;
+}
+
+.source {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-faint);
+  font-size: 10px;
+}
+
+.googleG {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--color-google);
+}
+
+@media (max-width: 575px) {
+  .card {
+    padding: 21px;
+  }
+}

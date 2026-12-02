@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48">
+  <!-- Eye / diamond accent -->
+  <polygon points="18,24 28,14 38,24 28,34" fill="none" stroke="#c41230" stroke-width="1.5"/>
+  <circle cx="28" cy="24" r="4" fill="#c41230"/>
+  <!-- Wordmark -->
+  <text x="48" y="31" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#f0ece8" letter-spacing="4">MICTAN</text>
+</svg>

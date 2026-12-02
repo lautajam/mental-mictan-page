@@ -1,0 +1,123 @@
+/* ============================================================
+   DESIGN TOKENS
+   Single source of truth for the visual palette.
+   To retheme: edit this block only.
+   ============================================================ */
+:root {
+  /* Colors — theatrical mystery palette */
+  --color-bg: #0e0c0c;
+  --color-bg-footer: #090707;
+  --color-accent: #c41230;
+  --color-accent-hover: #a50e28;
+  --color-gold: #c4933f;
+  --color-gold-subtle: rgba(196, 147, 63, 0.12);
+  --color-gold-border: rgba(196, 147, 63, 0.25);
+  --color-white: #f0ece8;
+  --color-muted: #9e9690;
+  --color-card: #161313;
+  --color-border: #2a2525;
+  --color-border-subtle: #1f1b1b;
+  --color-border-accent: #5a1520;
+  --color-text-dim: #ccc5c0;
+  --color-text-faint: #857d78;
+  --color-stars: #c4933f;
+  --color-google: #4285f4;
+
+  /* Typography */
+  --font-sans: var(--font-inter), Arial, sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+
+  /* Layout */
+  --section-py: 95px;
+  --section-py-sm: 65px;
+  --navbar-height: 68px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 13px;
+  --radius-lg: 17px;
+  --radius-xl: 23px;
+}
+
+/* ============================================================
+   RESET & BASE
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 12px;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ============================================================
+   UTILITIES
+   ============================================================ */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.eyebrow {
+  display: block;
+  color: var(--color-accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  margin: 0 0 18px;
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

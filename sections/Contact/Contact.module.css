@@ -1,0 +1,127 @@
+.section {
+  padding: 90px 0;
+  border-top: 1px solid var(--color-border-subtle);
+  scroll-margin-top: var(--navbar-height);
+}
+
+.heading {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.description {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 500px;
+  margin: 0 auto 35px;
+}
+
+.card {
+  max-width: 680px;
+  margin: auto;
+  padding: 35px;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldFull {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  color: var(--color-white);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.input,
+.select,
+.textarea {
+  background: var(--color-bg);
+  border: 1px solid #514747;
+  color: var(--color-white);
+  border-radius: 9px;
+  padding: 12px 14px;
+  font-size: 13px;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: #827a79;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 0.2rem rgba(255, 52, 75, 0.12);
+}
+
+.select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23b8b1b0' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.select option {
+  background: var(--color-bg);
+  color: var(--color-white);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.submit {
+  margin-top: 24px;
+}
+
+.note {
+  color: #918988;
+  font-size: 11px;
+  text-align: center;
+  margin-top: 17px;
+}
+
+@media (max-width: 575px) {
+  .section {
+    padding: var(--section-py-sm) 0;
+  }
+
+  .card {
+    padding: 23px 18px;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
