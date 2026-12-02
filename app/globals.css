@@ -28,8 +28,8 @@
   --font-display: var(--font-playfair), Georgia, serif;
 
   /* Layout */
-  --section-py: 95px;
-  --section-py-sm: 65px;
+  --section-py: 40px;
+  --section-py-sm: 30px;
   --navbar-height: 68px;
 
   /* Radii */
@@ -63,7 +63,8 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  /* clip (not hidden) so it doesn't create a scroll container and break sticky */
+  overflow-x: clip;
 }
 
 h1, h2, h3, h4, h5, h6 {

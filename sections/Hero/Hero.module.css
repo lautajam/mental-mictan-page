@@ -84,8 +84,9 @@
 .scroll {
   position: absolute;
   bottom: 25px;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
+  right: 0;
+  text-align: center;
   color: #c9c2c1;
   font-size: 9px;
   letter-spacing: 0.25em;

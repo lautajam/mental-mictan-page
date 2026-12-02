@@ -28,7 +28,7 @@ export function Navbar() {
   }
 
   return (
-    <header>
+    <header className={styles.header}>
       <nav className={styles.navbar} aria-label="Navegación principal">
         <div className={`container ${styles.inner}`}>
           <a href="#inicio" aria-label="Mictan — ir al inicio">

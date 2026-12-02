@@ -1,62 +1,65 @@
 .footer {
   background: var(--color-bg-footer);
   border-top: 1px solid var(--color-border-subtle);
-  padding: 55px 0 22px;
+  padding: 40px 0 20px;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 32px;
-  align-items: start;
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(28px, 5vw, 56px);
 }
 
-.brand {
-  color: var(--color-white);
-  font-size: 22px;
-  font-weight: 900;
-  letter-spacing: -0.05em;
-  text-transform: uppercase;
-  margin-bottom: 12px;
+.logo {
+  display: block;
+  width: 90px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .description {
   color: var(--color-text-faint);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.8;
-  max-width: 330px;
+  max-width: 400px;
 }
 
-.colTitle {
-  color: var(--color-white);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin-bottom: 17px;
-}
-
-.links {
+.social {
   display: flex;
-  flex-direction: column;
-  gap: 11px;
+  justify-content: center;
+  gap: 12px;
   list-style: none;
+  margin-top: 18px;
 }
 
-.links a,
-.links button {
+.social a,
+.social button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
   color: #a9a1a0;
-  font-size: 12px;
   background: none;
-  border: none;
   padding: 0;
-  text-align: left;
-  transition: color 0.2s;
+  transition: color 0.2s, border-color 0.2s, transform 0.25s, box-shadow 0.25s;
 }
 
-.links a:hover,
-.links button:hover {
+.social a:hover,
+.social button:hover {
   color: var(--color-accent);
+  border-color: var(--color-gold-border);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 24px rgba(196, 147, 63, 0.14);
 }
 
 .bottom {
@@ -64,8 +67,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  margin-top: 42px;
-  padding-top: 20px;
+  margin-top: 32px;
+  padding-top: 18px;
   border-top: 1px solid var(--color-border-subtle);
 }
 
@@ -92,17 +95,24 @@
 
 @media (max-width: 575px) {
   .footer {
-    padding-top: 40px;
+    padding-top: 35px;
   }
 
-  .grid {
-    grid-template-columns: 1fr;
+  .main {
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .info {
+    align-items: center;
   }
 
   .bottom {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
+    text-align: center;
     gap: 12px;
-    margin-top: 30px;
+    margin-top: 32px;
   }
 }

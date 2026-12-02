@@ -36,5 +36,8 @@ export interface SiteConfig {
   whatsappNumber: string;
   siteName: string;
   googleReviewsUrl: string;
+  instagramUrl: string;
+  youtubeUrl: string;
+  facebookUrl: string;
   defaultWhatsAppMessage: string;
 }

@@ -31,6 +31,13 @@
   background: var(--color-card);
   border: 1px solid var(--color-border);
   border-radius: 15px;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.summary:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-gold-border);
+  box-shadow: 0 8px 40px rgba(196, 147, 63, 0.14), 0 2px 12px rgba(196, 147, 63, 0.08);
 }
 
 .score {
@@ -89,6 +96,13 @@
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  /* Odd last item sits alone in its row: center it */
+  .grid > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 12px);
+  }
 }
 
 @media (max-width: 767px) {
@@ -117,5 +131,9 @@
 
   .grid {
     grid-template-columns: 1fr;
+  }
+
+  .grid > :last-child:nth-child(odd) {
+    width: 100%;
   }
 }

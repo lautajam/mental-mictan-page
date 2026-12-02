@@ -1,7 +1,11 @@
-.navbar {
+.header {
   position: sticky;
   top: 0;
   z-index: 100;
+}
+
+.navbar {
+  position: relative;
   isolation: isolate;
   background: rgba(33, 30, 30, 0.97);
   border-bottom: 1px solid var(--color-gold-border);

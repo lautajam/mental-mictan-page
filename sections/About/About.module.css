@@ -1,8 +1,7 @@
 .section {
-  min-height: 100vh;
   display: flex;
   align-items: center;
-  padding: 85px 0 65px;
+  padding: 40px 0;
   scroll-margin-top: var(--navbar-height);
 }
 
@@ -80,6 +79,13 @@
   flex-direction: column;
   justify-content: center;
   background: var(--color-gold-subtle);
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.award:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-gold-border);
+  box-shadow: 0 8px 40px rgba(196, 147, 63, 0.14), 0 2px 12px rgba(196, 147, 63, 0.08);
 }
 
 .award strong {
@@ -111,13 +117,13 @@
   }
 
   .section {
-    padding: 65px 0;
+    padding: 34px 0;
   }
 }
 
 @media (max-width: 575px) {
   .section {
-    padding: 40px 0;
+    padding: 28px 0;
   }
 
   .portrait {

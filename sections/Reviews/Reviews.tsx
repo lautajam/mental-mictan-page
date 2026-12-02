@@ -57,8 +57,8 @@ export function Reviews() {
         <div className={styles.bottom}>
           <ButtonLink
             href={siteConfig.googleReviewsUrl}
-            variant="outline"
-            size="md"
+            variant="primary"
+            size="lg"
           >
             VER TODAS LAS OPINIONES EN GOOGLE
           </ButtonLink>

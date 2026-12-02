@@ -5,8 +5,7 @@ import { siteConfig } from "@/data/config";
 import { Button } from "@/components/ui/Button/Button";
 import styles from "./Hero.module.css";
 
-// Mock background — replace with "/portada.jpg" when real image is available
-const HERO_BG = "https://picsum.photos/seed/mictan-hero/1600/900";
+const HERO_BG = "/fondo.png";
 
 export function Hero() {
   const bgStyle = {
