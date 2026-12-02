@@ -25,14 +25,12 @@ export function Contact() {
   function handleSubmit(e: FormEvent) {
     e.preventDefault();
 
-    const fechaFormateada = fecha
-      ? fecha.split("-").reverse().join("/")
-      : "No especificada";
+    const fechaFormateada = fecha.split("-").reverse().join("/");
 
     const texto = `Hola, Mictan. Quisiera realizar una consulta.
 
 *Nombre:* ${nombre}
-*Teléfono:* ${telefono || "No especificado"}
+*Teléfono:* ${telefono}
 *Tipo de evento:* ${evento}
 *Fecha:* ${fechaFormateada}
 
@@ -58,7 +56,7 @@ ${mensaje}`;
 
         <RevealWrapper delay={150}>
         <div className={styles.card}>
-          <form onSubmit={handleSubmit} noValidate>
+          <form onSubmit={handleSubmit}>
             <div className={styles.row}>
               <div className={styles.field}>
                 <label htmlFor="nombre" className={styles.label}>
@@ -77,13 +75,14 @@ ${mensaje}`;
 
               <div className={styles.field}>
                 <label htmlFor="telefono" className={styles.label}>
-                  Teléfono
+                  Teléfono *
                 </label>
                 <input
                   type="tel"
                   id="telefono"
                   className={styles.input}
                   placeholder="Tu número de contacto"
+                  required
                   value={telefono}
                   onChange={(e) => setTelefono(e.target.value)}
                 />
@@ -115,12 +114,13 @@ ${mensaje}`;
 
               <div className={styles.field}>
                 <label htmlFor="fecha" className={styles.label}>
-                  Fecha del evento
+                  Fecha del evento *
                 </label>
                 <input
                   type="date"
                   id="fecha"
                   className={styles.input}
+                  required
                   value={fecha}
                   onChange={(e) => setFecha(e.target.value)}
                 />

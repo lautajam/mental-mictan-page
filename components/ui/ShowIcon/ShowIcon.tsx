@@ -37,17 +37,28 @@ export function ShowIcon({ name, className }: ShowIconProps) {
           <path d="M8 8h32L24 26z" />
           <path d="M24 26v14M16 40h16" />
           <path d="M13 14h22" />
-          <path d="M32 3l-5 10" />
-          <circle cx="33" cy="20" r="0.8" fill="currentColor" />
+          {/* Palillo con aceituna dentro de la copa */}
+          <path d="M34 4L21 20" />
+          <circle cx="25" cy="15" r="2.3" />
         </>
       )}
 
       {name === "cards" && (
         <>
-          {/* Dos cartas */}
+          {/* Dos cartas: la de adelante lleva relleno del color de la card
+              para tapar el borde de la de atrás */}
           <rect x="7" y="9" width="21" height="29" rx="3" transform="rotate(-12 17.5 23.5)" />
-          <rect x="20" y="9" width="21" height="29" rx="3" transform="rotate(10 30.5 23.5)" />
-          <path d="M30.5 19.5l3.2 4.5-3.2 4.5-3.2-4.5z" fill="currentColor" stroke="none" />
+          <g transform="rotate(10 30.5 23.5)">
+            <rect
+              x="20"
+              y="9"
+              width="21"
+              height="29"
+              rx="3"
+              style={{ fill: "var(--color-card)" }}
+            />
+            <path d="M30.5 19.5l3.2 4.5-3.2 4.5-3.2-4.5z" fill="currentColor" stroke="none" />
+          </g>
         </>
       )}
 

@@ -54,8 +54,9 @@ export function Footer() {
           />
           <div className={styles.info}>
           <p className={styles.description}>
-            Mago y mentalista. Entretenimiento para eventos sociales, privados
-            y corporativos.
+            Mago y mentalista.
+            <br />
+            Entretenimiento para eventos sociales, privados y corporativos.
           </p>
           <ul className={styles.social} role="list">
             <li>
