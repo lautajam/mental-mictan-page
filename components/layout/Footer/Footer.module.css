@@ -16,6 +16,12 @@
   width: 90px;
   height: auto;
   flex-shrink: 0;
+  transition: transform 0.25s, filter 0.25s;
+}
+
+.logo:hover {
+  transform: translateY(-3px);
+  filter: drop-shadow(0 4px 10px rgba(196, 147, 63, 0.55));
 }
 
 .info {

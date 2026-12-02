@@ -42,7 +42,7 @@ export function Shows() {
             size="lg"
             onClick={() => openWhatsApp(siteConfig.showsWhatsAppMessage)}
           >
-            CONSULTAR Y CONTRATAR
+            HABLEMOS DE TU EVENTO
           </Button>
         </div>
       </div>

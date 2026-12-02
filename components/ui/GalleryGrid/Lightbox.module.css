@@ -1,0 +1,93 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Room for the close button on top and the arrows on the sides */
+  padding: 64px 72px;
+  background: rgba(0, 0, 0, 0.92);
+  animation: fadeIn 0.15s ease;
+}
+
+.photo {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  animation: fadeIn 0.2s ease;
+}
+
+.button {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.button:hover {
+  color: var(--color-gold);
+  border-color: var(--color-gold-border);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.close {
+  top: 12px;
+  right: 14px;
+  font-size: 18px;
+}
+
+.prev,
+.next {
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 28px;
+}
+
+.prev {
+  left: 14px;
+}
+
+.next {
+  right: 14px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 575px) {
+  /* The photo uses the full width; arrows float over its edges */
+  .overlay {
+    padding: 64px 0;
+  }
+
+  .prev {
+    left: 8px;
+  }
+
+  .next {
+    right: 8px;
+  }
+}

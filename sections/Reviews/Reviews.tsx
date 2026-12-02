@@ -39,7 +39,7 @@ export function Reviews() {
                 +{reviewsSummary.total} reseñas
               </p>
               <div className={styles.googleMark}>
-                <span>Reseñas de Google</span>
+                <span>En Google</span>
               </div>
             </div>
           </div>

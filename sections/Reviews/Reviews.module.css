@@ -130,4 +130,16 @@
   .grid > :last-child:nth-child(odd) {
     width: 100%;
   }
+
+  /* Narrower, centered cards when there's a single column */
+  .grid > * {
+    width: 100%;
+    max-width: 340px;
+    justify-self: center;
+  }
+
+  /* Score card matches the width of the review cards */
+  .summary {
+    max-width: 340px;
+  }
 }

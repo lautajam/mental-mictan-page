@@ -28,6 +28,14 @@
   object-position: center 25%;
   border: 1px solid #494444;
   border-radius: var(--radius-xl);
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+/* Same hover as the cards */
+.portrait:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-gold-border);
+  box-shadow: 0 8px 40px rgba(196, 147, 63, 0.14), 0 2px 12px rgba(196, 147, 63, 0.08);
 }
 
 .role {

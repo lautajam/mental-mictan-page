@@ -143,7 +143,7 @@ export function Contact() {
 
             <div className={styles.submit}>
               <Button variant="primary" size="lg" type="submit" full>
-                Enviar consulta por WhatsApp
+                ENVIAR CONSULTA
               </Button>
             </div>
 

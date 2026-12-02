@@ -54,7 +54,7 @@ export const shows: Show[] = [
     slug: "corporativo",
     number: "04",
     label: "CORPORATIVO",
-    title: "Show General Corporativo",
+    title: "Show Corporativo a Medida",
     icon: "corporate",
     shortDescription:
       "Una propuesta pensada a medida para empresas, presentaciones de productos y acontecimientos especiales.",

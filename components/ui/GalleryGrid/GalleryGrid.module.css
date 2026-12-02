@@ -58,18 +58,6 @@
   outline-offset: 4px;
 }
 
-/* Modal lightbox */
-.lightboxImage {
-  max-width: 100%;
-  max-height: 78vh;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-  border-radius: 7px;
-  display: block;
-  margin: 0 auto;
-}
-
 @media (max-width: 991px) {
   .grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));

@@ -56,6 +56,13 @@
     grid-template-columns: 1fr;
   }
 
+  /* Narrower, centered cards when there's a single column (same as reviews) */
+  .grid > * {
+    width: 100%;
+    max-width: 340px;
+    justify-self: center;
+  }
+
   .bottom {
     margin-top: 35px;
   }

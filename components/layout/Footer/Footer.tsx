@@ -45,13 +45,15 @@ export function Footer() {
     <footer className={styles.footer}>
       <div className="container">
         <div className={styles.main}>
-          <Image
-            src="/logo.svg"
-            alt="Mictan"
-            width={261}
-            height={220}
-            className={styles.logo}
-          />
+          <a href="#inicio" aria-label="Mictan — ir al inicio">
+            <Image
+              src="/logo.svg"
+              alt="Mictan"
+              width={261}
+              height={220}
+              className={styles.logo}
+            />
+          </a>
           <div className={styles.info}>
           <p className={styles.description}>
             Mago y mentalista.

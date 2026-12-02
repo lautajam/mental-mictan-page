@@ -50,7 +50,7 @@ export function ShowCard({ show }: ShowCardProps) {
         titleIcon={<ShowIcon name={show.icon} className={styles.modalIcon} />}
         footer={
           <Button variant="primary" size="sm" onClick={handleHire}>
-            CONTRATAR ESTE SHOW
+            CONSULTAR POR ESTE SHOW
           </Button>
         }
       >

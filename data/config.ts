@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 
   // Botón "Contratar este show" dentro de cada show.
   // {show} = nombre del show elegido.
-  showHireWhatsAppMessage: `Hola, Mictan. Me interesa contratar el siguiente espectáculo: {show}.
+  showHireWhatsAppMessage: `Hola, Mictan. Quiero consultar por el siguiente show: {show}.
 
 Quisiera recibir más información sobre disponibilidad y presupuesto.`,
 

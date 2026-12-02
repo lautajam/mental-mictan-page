@@ -52,13 +52,13 @@ export function Navbar() {
             ))}
             <li>
               <button className={styles.cta} onClick={handleCta}>
-                Contratar show
+                CONTRATAR SHOW
               </button>
             </li>
           </ul>
 
           <button className={`${styles.cta} ${styles.barCta}`} onClick={handleCta}>
-            Contratar show
+            CONTRATAR SHOW
           </button>
 
           <button
