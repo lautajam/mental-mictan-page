@@ -1,9 +1,12 @@
+export type ShowIconName = "mentalism" | "bar" | "cards" | "corporate";
+
 export interface Show {
   id: string;
   slug: string;
   number: string;
   label: string;
   title: string;
+  icon: ShowIconName;
   image: string;
   imageAlt: string;
   shortDescription: string;

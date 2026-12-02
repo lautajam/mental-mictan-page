@@ -1,8 +1,7 @@
 import { RevealWrapper } from "@/components/ui/RevealWrapper/RevealWrapper";
 import styles from "./About.module.css";
 
-// Mock portrait — replace with "/foto.jpg" when real image is available
-const PORTRAIT_SRC = "https://picsum.photos/seed/mictan-portrait/490/612";
+const PORTRAIT_SRC = "/fotos/retrato.jpg";
 
 const awards = [
   {

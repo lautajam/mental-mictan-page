@@ -150,5 +150,9 @@
 
   .award {
     min-height: 82px;
+    text-align: center;
+    width: 100%;
+    max-width: 300px;
+    justify-self: center;
   }
 }

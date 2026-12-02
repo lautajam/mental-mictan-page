@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import { ShowIcon } from "@/components/ui/ShowIcon/ShowIcon";
 import { Modal } from "@/components/ui/Modal/Modal";
 import { Button } from "@/components/ui/Button/Button";
 import { openWhatsApp } from "@/lib/whatsapp";
@@ -26,12 +26,9 @@ export function ShowCard({ show }: ShowCardProps) {
   return (
     <>
       <article className={styles.card}>
-        <img
-          src={show.image}
-          alt={show.imageAlt}
-          className={styles.image}
-          loading="lazy"
-        />
+        <div className={styles.iconWrap}>
+          <ShowIcon name={show.icon} className={styles.icon} />
+        </div>
 
         <div className={styles.body}>
           <span className={styles.number}>
@@ -50,6 +47,7 @@ export function ShowCard({ show }: ShowCardProps) {
         isOpen={isOpen}
         onClose={() => setIsOpen(false)}
         title={show.title}
+        titleIcon={<ShowIcon name={show.icon} className={styles.modalIcon} />}
         footer={
           <Button variant="primary" size="sm" onClick={handleHire}>
             CONTRATAR ESTE SHOW

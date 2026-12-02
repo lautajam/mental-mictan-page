@@ -5,7 +5,7 @@ import { siteConfig } from "@/data/config";
 import { Button } from "@/components/ui/Button/Button";
 import styles from "./Hero.module.css";
 
-const HERO_BG = "/fondo.png";
+const HERO_BG = "/fotos/portada.png";
 
 export function Hero() {
   const bgStyle = {

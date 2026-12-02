@@ -15,12 +15,27 @@
   box-shadow: 0 8px 40px rgba(196, 147, 63, 0.14), 0 2px 12px rgba(196, 147, 63, 0.08);
 }
 
-.image {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  display: block;
-  background: var(--color-border-subtle);
+.iconWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 34px 0 6px;
+  color: #6f6766;
+  transition: color 0.3s;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  transition: transform 0.3s;
+}
+
+.card:hover .iconWrap {
+  color: var(--color-gold);
+}
+
+.card:hover .icon {
+  transform: scale(1.1);
 }
 
 .body {
@@ -56,6 +71,11 @@
 }
 
 /* Modal styles */
+.modalIcon {
+  width: 34px;
+  height: 34px;
+}
+
 .modalImage {
   width: 100%;
   max-height: 260px;

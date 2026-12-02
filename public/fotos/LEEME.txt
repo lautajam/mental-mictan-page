@@ -1,0 +1,20 @@
+FOTOS DEL SITIO
+===============
+Para cambiar una foto, reemplazá el archivo por otro con el MISMO NOMBRE.
+
+portada.png        Fondo del inicio (horizontal, ~1600x900)
+retrato.jpg        Foto de "Sobre mí" (vertical, ~490x612)
+shows/show-1.jpg   Show Central       (se ve al abrir "Más información")
+shows/show-2.jpg   Recepción y Resto / Bar
+shows/show-3.jpg   Close-up
+shows/show-4.jpg   Corporativo (formato ~600x375)
+                   Las cards llevan un ícono SVG (components/ui/ShowIcon).
+
+galeria/           Todas las imágenes de esta carpeta aparecen en la galería,
+                   ordenadas por nombre (foto-01, foto-02, ...).
+                   Para agregar una foto: copiala acá.
+                   Para quitarla: borrala.
+                   Formatos: jpg, jpeg, png, webp, avif, gif.
+
+Si cambiás la extensión de portada, retrato o shows (por ejemplo .png -> .jpg),
+hay que actualizar el nombre en el código (Hero.tsx, About.tsx, data/shows.ts).

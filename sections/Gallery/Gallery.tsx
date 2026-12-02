@@ -1,9 +1,11 @@
-import { galleryImages } from "@/data/gallery";
+import { getGalleryImages } from "@/lib/photos";
 import { GalleryGrid } from "@/components/ui/GalleryGrid/GalleryGrid";
 import { RevealWrapper } from "@/components/ui/RevealWrapper/RevealWrapper";
 import styles from "./Gallery.module.css";
 
 export function Gallery() {
+  const galleryImages = getGalleryImages();
+
   return (
     <section className={styles.section} id="galeria">
       <div className="container">

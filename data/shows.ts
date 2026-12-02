@@ -7,7 +7,8 @@ export const shows: Show[] = [
     number: "01",
     label: "CENTRAL",
     title: "Show Central de Mentalismo",
-    image: "https://picsum.photos/seed/show-central/600/375",
+    icon: "mentalism",
+    image: "/fotos/shows/show-1.jpg",
     imageAlt: "Show principal de mentalismo",
     shortDescription:
       "Un espectáculo central que combina mentalismo y humor para convertir tu evento en una experiencia única.",
@@ -24,7 +25,8 @@ export const shows: Show[] = [
     number: "02",
     label: "RECEPCIÓN",
     title: "Recepción y Resto / Bar",
-    image: "https://picsum.photos/seed/show-recepcion/600/375",
+    icon: "bar",
+    image: "/fotos/shows/show-2.jpg",
     imageAlt: "Magia durante recepciones y restaurantes",
     shortDescription:
       "Magia de cerca para entretener a tus invitados mientras esperan, conversan o disfrutan de la celebración.",
@@ -41,7 +43,8 @@ export const shows: Show[] = [
     number: "03",
     label: "CLOSE-UP",
     title: "Show de Magia Close-Up",
-    image: "https://picsum.photos/seed/show-closeup/600/375",
+    icon: "cards",
+    image: "/fotos/shows/show-3.jpg",
     imageAlt: "Show de magia close-up",
     shortDescription:
       "Magia y mentalismo a centímetros de los ojos de los espectadores, con participación directa del público.",
@@ -58,7 +61,8 @@ export const shows: Show[] = [
     number: "04",
     label: "CORPORATIVO",
     title: "Show General Corporativo",
-    image: "https://picsum.photos/seed/show-corporativo/600/375",
+    icon: "corporate",
+    image: "/fotos/shows/show-4.jpg",
     imageAlt: "Show corporativo de magia y mentalismo",
     shortDescription:
       "Una propuesta pensada a medida para empresas, presentaciones de productos y acontecimientos especiales.",

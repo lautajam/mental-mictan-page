@@ -8,6 +8,7 @@ interface ModalProps {
   isOpen: boolean;
   onClose: () => void;
   title?: string;
+  titleIcon?: React.ReactNode;
   large?: boolean;
   children: React.ReactNode;
   footer?: React.ReactNode;
@@ -18,6 +19,7 @@ export function Modal({
   isOpen,
   onClose,
   title,
+  titleIcon,
   large = false,
   children,
   footer,
@@ -71,7 +73,12 @@ export function Modal({
           </div>
         ) : (
           <div className={styles.header}>
-            {title && <h3 className={styles.title}>{title}</h3>}
+            <div className={styles.titleWrap}>
+              {titleIcon && (
+                <span className={styles.titleIcon}>{titleIcon}</span>
+              )}
+              {title && <h3 className={styles.title}>{title}</h3>}
+            </div>
             <button
               className={styles.close}
               onClick={onClose}
