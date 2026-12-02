@@ -75,12 +75,6 @@
   margin-top: 6px;
 }
 
-.googleG {
-  font-size: 20px;
-  font-weight: 800;
-  color: var(--color-google);
-}
-
 .grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

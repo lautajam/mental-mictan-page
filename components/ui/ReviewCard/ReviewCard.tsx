@@ -11,13 +11,19 @@ export function ReviewCard({ review }: ReviewCardProps) {
   return (
     <article className={styles.card}>
       <div className={styles.top}>
-        <div className={styles.avatar} aria-hidden="true">
-          {review.initial}
+        <div className={styles.avatar}>
+          {review.photo ? (
+            <img
+              src={review.photo}
+              alt={review.author}
+              className={styles.avatarImg}
+              loading="lazy"
+            />
+          ) : (
+            <span aria-hidden="true">{review.author.charAt(0)}</span>
+          )}
         </div>
-        <div>
-          <p className={styles.author}>{review.author}</p>
-          <p className={styles.date}>{review.date}</p>
-        </div>
+        <p className={styles.author}>{review.author}</p>
       </div>
 
       <div
@@ -28,13 +34,6 @@ export function ReviewCard({ review }: ReviewCardProps) {
       </div>
 
       <p className={styles.text}>{review.text}</p>
-
-      <div className={styles.source}>
-        <span>Opinión de demostración</span>
-        <span className={styles.googleG} aria-hidden="true">
-          G
-        </span>
-      </div>
     </article>
   );
 }

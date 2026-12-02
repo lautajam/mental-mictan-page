@@ -17,8 +17,7 @@ export interface Show {
 export interface Review {
   id: string;
   author: string;
-  initial: string;
-  date: string;
+  photo?: string;
   rating: number;
   text: string;
 }
@@ -43,4 +42,7 @@ export interface SiteConfig {
   youtubeUrl: string;
   facebookUrl: string;
   defaultWhatsAppMessage: string;
+  showsWhatsAppMessage: string;
+  showHireWhatsAppMessage: string;
+  contactFormWhatsAppMessage: string;
 }

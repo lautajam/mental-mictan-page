@@ -1,7 +1,8 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import { openWhatsApp } from "@/lib/whatsapp";
+import { fillMessage, openWhatsApp } from "@/lib/whatsapp";
+import { siteConfig } from "@/data/config";
 import { Button } from "@/components/ui/Button/Button";
 import { RevealWrapper } from "@/components/ui/RevealWrapper/RevealWrapper";
 import styles from "./Contact.module.css";
@@ -27,15 +28,13 @@ export function Contact() {
 
     const fechaFormateada = fecha.split("-").reverse().join("/");
 
-    const texto = `Hola, Mictan. Quisiera realizar una consulta.
-
-*Nombre:* ${nombre}
-*Teléfono:* ${telefono}
-*Tipo de evento:* ${evento}
-*Fecha:* ${fechaFormateada}
-
-*Detalles de la propuesta:*
-${mensaje}`;
+    const texto = fillMessage(siteConfig.contactFormWhatsAppMessage, {
+      nombre,
+      telefono,
+      evento,
+      fecha: fechaFormateada,
+      mensaje,
+    });
 
     openWhatsApp(texto);
   }

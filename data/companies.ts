@@ -1,10 +1,16 @@
 import type { Company } from "@/types";
 
+/**
+ * EMPRESAS DEL CARRUSEL
+ * ---------------------
+ * Copiá el logo a public/empresas/ y agregá una línea acá.
+ * El orden de la lista es el orden en el carrusel.
+ */
 export const companies: Company[] = [
-  { id: "1", name: "Gran Hotel Buenos Aires", logo: "/empresas/empresa-1.svg" },
-  { id: "2", name: "Nexo Eventos", logo: "/empresas/empresa-2.svg" },
-  { id: "3", name: "Meridian Group", logo: "/empresas/empresa-3.svg" },
-  { id: "4", name: "Estudio Torres", logo: "/empresas/empresa-4.svg" },
-  { id: "5", name: "Celebra Buenos Aires", logo: "/empresas/empresa-5.svg" },
-  { id: "6", name: "Puerta Dorada", logo: "/empresas/empresa-6.svg" },
+  { id: "1", name: "Bar Mágico", logo: "/empresas/bar_magico.jpg" },
+  { id: "2", name: "CIDAC", logo: "/empresas/cidac.png" },
+  { id: "3", name: "El Vitral", logo: "/empresas/el_vitral.jpg" },
+  { id: "4", name: "Meriendas Mágicas", logo: "/empresas/meriendas_magicas.jpg" },
+  { id: "5", name: "Puerta Medrano", logo: "/empresas/puerta_medrano.jpg" },
+  { id: "6", name: "Siga al Conejo Blanco", logo: "/empresas/siga_al_conejo_blanco.png" },
 ];

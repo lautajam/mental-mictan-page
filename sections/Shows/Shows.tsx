@@ -40,11 +40,7 @@ export function Shows() {
           <Button
             variant="primary"
             size="lg"
-            onClick={() =>
-              openWhatsApp(
-                "Hola, Mictan. Estoy interesado/a en conocer las propuestas de shows para mi evento. ¿Podrías asesorarme y enviarme información sobre disponibilidad y presupuesto?"
-              )
-            }
+            onClick={() => openWhatsApp(siteConfig.showsWhatsAppMessage)}
           >
             CONSULTAR Y CONTRATAR
           </Button>

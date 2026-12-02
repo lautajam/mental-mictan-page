@@ -4,7 +4,7 @@ import { useState } from "react";
 import { ShowIcon } from "@/components/ui/ShowIcon/ShowIcon";
 import { Modal } from "@/components/ui/Modal/Modal";
 import { Button } from "@/components/ui/Button/Button";
-import { openWhatsApp } from "@/lib/whatsapp";
+import { fillMessage, openWhatsApp } from "@/lib/whatsapp";
 import { siteConfig } from "@/data/config";
 import type { Show } from "@/types";
 import styles from "./ShowCard.module.css";
@@ -19,7 +19,7 @@ export function ShowCard({ show }: ShowCardProps) {
   function handleHire() {
     setIsOpen(false);
     openWhatsApp(
-      `Hola, Mictan. Me interesa contratar el siguiente espectáculo: ${show.title}.\n\nQuisiera recibir más información sobre disponibilidad y presupuesto.`
+      fillMessage(siteConfig.showHireWhatsAppMessage, { show: show.title })
     );
   }
 

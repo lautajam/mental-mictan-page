@@ -36,10 +36,9 @@ export function Reviews() {
                 ★★★★★
               </div>
               <p className={styles.reviewsCount}>
-                Basado en {reviewsSummary.total} opiniones
+                +{reviewsSummary.total} reseñas
               </p>
               <div className={styles.googleMark}>
-                <span className={styles.googleG} aria-hidden="true">G</span>
                 <span>Reseñas de Google</span>
               </div>
             </div>
