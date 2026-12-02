@@ -47,7 +47,7 @@ export const siteConfig: SiteConfig = {
   defaultWhatsAppMessage: `Hola, Mictan. Estoy interesado/a en contratar un show para un evento. Me gustaría recibir información sobre disponibilidad y presupuestos.`,
 
   // Botón "Preguntá por tu zona" del mapa (pie de página).
-  zoneWhatsAppMessage: `Hola, Mictan. Quería saber si trabajás en mi zona. Estoy en: `,
+  zoneWhatsAppMessage: `Hola, Mictan. Quería saber si trabajás en mi zona. Mi evento es en: `,
 
   // Botón "Hablemos de tu evento" que está debajo de las cards de shows.
   showsWhatsAppMessage: `Hola, Mictan. Estoy interesado/a en conocer las propuestas de shows para mi evento. ¿Podrías asesorarme y enviarme información sobre disponibilidad y presupuesto?`,
