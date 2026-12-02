@@ -1,7 +1,6 @@
+import { findPhoto } from "@/lib/photos";
 import { RevealWrapper } from "@/components/ui/RevealWrapper/RevealWrapper";
 import styles from "./About.module.css";
-
-const PORTRAIT_SRC = "/fotos/retrato.jpg";
 
 const awards = [
   {
@@ -19,6 +18,9 @@ const awards = [
 ];
 
 export function About() {
+  // Busca public/fotos/retrato.* (jpg, jpeg, png, webp...)
+  const PORTRAIT_SRC = findPhoto("retrato");
+
   return (
     <section className={styles.section} id="sobre-mi">
       <div className="container">

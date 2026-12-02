@@ -8,8 +8,6 @@ export const shows: Show[] = [
     label: "CENTRAL",
     title: "Show Central de Mentalismo",
     icon: "mentalism",
-    image: "/fotos/shows/show-1.jpg",
-    imageAlt: "Show principal de mentalismo",
     shortDescription:
       "Un espectáculo central que combina mentalismo y humor para convertir tu evento en una experiencia única.",
     longDescription: [
@@ -26,8 +24,6 @@ export const shows: Show[] = [
     label: "RECEPCIÓN",
     title: "Recepción y Resto / Bar",
     icon: "bar",
-    image: "/fotos/shows/show-2.jpg",
-    imageAlt: "Magia durante recepciones y restaurantes",
     shortDescription:
       "Magia de cerca para entretener a tus invitados mientras esperan, conversan o disfrutan de la celebración.",
     longDescription: [
@@ -44,8 +40,6 @@ export const shows: Show[] = [
     label: "CLOSE-UP",
     title: "Show de Magia Close-Up",
     icon: "cards",
-    image: "/fotos/shows/show-3.jpg",
-    imageAlt: "Show de magia close-up",
     shortDescription:
       "Magia y mentalismo a centímetros de los ojos de los espectadores, con participación directa del público.",
     longDescription: [
@@ -62,8 +56,6 @@ export const shows: Show[] = [
     label: "CORPORATIVO",
     title: "Show General Corporativo",
     icon: "corporate",
-    image: "/fotos/shows/show-4.jpg",
-    imageAlt: "Show corporativo de magia y mentalismo",
     shortDescription:
       "Una propuesta pensada a medida para empresas, presentaciones de productos y acontecimientos especiales.",
     longDescription: [

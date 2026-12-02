@@ -18,8 +18,12 @@
   overflow: hidden;
   width: 100%;
   max-width: 540px;
-  max-height: 90vh;
-  overflow-y: auto;
+  /* Never taller than the screen: the body shrinks (the photo gives up space
+     first) instead of the whole dialog getting a scrollbar. */
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  display: flex;
+  flex-direction: column;
   animation: slideUp 0.2s ease;
 }
 
@@ -28,6 +32,7 @@
 }
 
 .header {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -86,9 +91,16 @@
 
 .body {
   padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  /* Only a last resort, if even the text alone doesn't fit (very short screens) */
+  overflow-y: auto;
 }
 
 .footer {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: flex-end;

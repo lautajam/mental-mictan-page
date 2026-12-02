@@ -23,6 +23,9 @@
   width: 100%;
   aspect-ratio: 490 / 612;
   object-fit: cover;
+  /* Encuadre dentro del marco: 0% = muestra más la parte de arriba (la foto "baja"),
+     50% = centrada, 100% = muestra más la parte de abajo */
+  object-position: center 25%;
   border: 1px solid #494444;
   border-radius: var(--radius-xl);
 }

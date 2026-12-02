@@ -54,12 +54,6 @@ export function ShowCard({ show }: ShowCardProps) {
           </Button>
         }
       >
-        <img
-          src={show.image}
-          alt={show.imageAlt}
-          className={styles.modalImage}
-        />
-
         {show.longDescription.map((paragraph, i) => (
           <p key={i} className={styles.modalText}>
             {paragraph}

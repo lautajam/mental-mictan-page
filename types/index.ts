@@ -7,8 +7,6 @@ export interface Show {
   label: string;
   title: string;
   icon: ShowIconName;
-  image: string;
-  imageAlt: string;
   shortDescription: string;
   longDescription: string[];
   idealFor: string;
