@@ -36,7 +36,8 @@ export const siteConfig: SiteConfig = {
   facebookUrl: "#",
 
   // Link a las reseñas de Google (botón "Ver todas las opiniones")
-  googleReviewsUrl: "#",
+  googleReviewsUrl:
+    "https://www.google.com.ar/search?q=Mictan+%7C+Mago+%26+Mentalista&ludocid=17606385633460869748&lsig=AB86z5XQy0SD9bmt7SIXphhliiE_#lkt=LocalPoiPhotos&lrd=0x6974133760e61dcb:0xf456727374f9da74,1,,,,",
 
   // Mail de contacto (ícono de sobre del pie de página)
   email: "contacto@mentalmictan.com.ar",

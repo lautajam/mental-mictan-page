@@ -67,6 +67,9 @@ export function ButtonLink({
   return (
     <a
       href={href}
+      {...(href.startsWith("http")
+        ? { target: "_blank", rel: "noopener noreferrer" }
+        : {})}
       className={[
         styles.btn,
         styles[variant],
