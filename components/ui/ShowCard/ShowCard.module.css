@@ -70,6 +70,19 @@
   flex: 1;
 }
 
+/* Hovering the card paints the button like the rest of the site's buttons */
+.card:hover .moreButton {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* ...and hovering the button itself gives the usual darker, lifted state */
+.card .moreButton:hover {
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  transform: translateY(-2px);
+}
+
 /* Modal styles */
 .modalIcon {
   width: 34px;

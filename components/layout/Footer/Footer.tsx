@@ -1,7 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import Image from "next/image";
+import { Button } from "@/components/ui/Button/Button";
+import { ShowIcon } from "@/components/ui/ShowIcon/ShowIcon";
+import { Modal } from "@/components/ui/Modal/Modal";
 import { openWhatsApp } from "@/lib/whatsapp";
 import { siteConfig } from "@/data/config";
 import { MindTrick } from "./MindTrick";
@@ -13,6 +16,9 @@ const MAIL_PATH =
 
 const WHATSAPP_PATH =
   "M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2m0 1.8a8.1 8.1 0 1 1-4.2 15.02l-.3-.18-3.08.9.92-3-.2-.31A8.1 8.1 0 0 1 12.04 3.8m-3.1 3.9c-.17 0-.45.06-.69.32-.23.26-.9.88-.9 2.14s.92 2.48 1.05 2.65c.13.17 1.8 2.88 4.44 3.92 2.2.87 2.65.7 3.12.65.48-.04 1.54-.63 1.76-1.24.22-.6.22-1.13.15-1.24-.06-.1-.23-.17-.49-.3-.26-.13-1.54-.76-1.78-.85-.24-.09-.4-.13-.58.13-.17.26-.67.85-.82 1.02-.15.18-.3.2-.56.07-.26-.13-1.1-.4-2.09-1.29-.77-.69-1.3-1.54-1.45-1.8-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.45.13-.15.17-.26.26-.43.09-.18.04-.33-.02-.46-.07-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5z";
+
+const PIN_PATH =
+  "M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7m0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5";
 
 function Icon({ path, size = 18 }: { path: string; size?: number }) {
   return (
@@ -48,6 +54,9 @@ const socials = [
 
 export function Footer() {
   const [copied, setCopied] = useState(false);
+  // Which popup is open (only reachable on narrow screens)
+  const [popup, setPopup] = useState<"zone" | "trick" | null>(null);
+  const closePopup = useCallback(() => setPopup(null), []);
 
   function copyEmail() {
     navigator.clipboard?.writeText(siteConfig.email).then(() => {
@@ -56,22 +65,29 @@ export function Footer() {
     });
   }
 
+  // Shown as a column on wide screens and inside a popup on narrow ones
+  const zoneContent = (
+    <>
+      <ZoneMap />
+      <p className={styles.zoneQuestion}>¿Tu evento no es acá?</p>
+      <Button
+        size="sm"
+        className={styles.zoneButton}
+        onClick={() => openWhatsApp(siteConfig.zoneWhatsAppMessage)}
+      >
+        CONSULTÁ TU ZONA
+      </Button>
+    </>
+  );
+
   return (
     <footer className={styles.footer}>
       <div className="container">
         <div className={styles.main}>
           {/* Izquierda: zona de trabajo */}
           <div className={styles.zone}>
-            <p className={styles.colTitle}>Por dónde trabajo</p>
-            <ZoneMap />
-            <p className={styles.zoneQuestion}>¿Tu evento no es acá?</p>
-            <button
-              type="button"
-              className={styles.zoneButton}
-              onClick={() => openWhatsApp(siteConfig.zoneWhatsAppMessage)}
-            >
-              CONSULTÁ TU ZONA
-            </button>
+            <p className={styles.colTitle}>Zonas donde trabajo</p>
+            {zoneContent}
           </div>
 
           {/* Centro: marca y contacto */}
@@ -129,6 +145,16 @@ export function Footer() {
             </p>
           </div>
 
+          {/* Pantallas angostas: botones que abren la zona y el truco */}
+          <div className={styles.triggers}>
+            <Button size="sm" onClick={() => setPopup("zone")}>
+              ZONAS DONDE TRABAJO
+            </Button>
+            <Button size="sm" onClick={() => setPopup("trick")}>
+              ¿TE LEO LA MENTE?
+            </Button>
+          </div>
+
           {/* Derecha: la sorpresa */}
           <div className={styles.surprise}>
             <p className={styles.colTitle}>¿Te leo la mente?</p>
@@ -138,14 +164,31 @@ export function Footer() {
 
         <div className={styles.bottom}>
           <p className={styles.copyright}>
-            © 2026 <strong>MICTAN</strong> · Mago &amp; Mentalista. Todos los
-            derechos reservados.
+            © 2026 <strong>MICTAN</strong> · Mago &amp; Mentalista.
+            <br />
+            Todos los derechos reservados.
           </p>
-          <a href="#inicio" className={styles.topLink}>
-            VOLVER AL INICIO ↑
-          </a>
         </div>
       </div>
+
+      <Modal
+        isOpen={popup === "zone"}
+        onClose={closePopup}
+        title="Zonas donde trabajo"
+        titleIcon={<Icon path={PIN_PATH} size={30} />}
+      >
+        <div className={styles.popup}>{zoneContent}</div>
+      </Modal>
+      <Modal
+        isOpen={popup === "trick"}
+        onClose={closePopup}
+        title="¿Te leo la mente?"
+        titleIcon={<ShowIcon name="mentalism" className={styles.popupIcon} />}
+      >
+        <div className={styles.popup}>
+          <MindTrick />
+        </div>
+      </Modal>
     </footer>
   );
 }

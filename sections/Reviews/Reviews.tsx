@@ -12,7 +12,11 @@ export function Reviews() {
         <RevealWrapper>
           <div style={{ textAlign: "center" }}>
             <span className="eyebrow">Opiniones</span>
-            <h2 className={styles.heading}>Experiencias de clientes</h2>
+            <h2 className={styles.heading}>
+              Experiencias{" "}
+              <br className="break-narrow" />
+              de clientes
+            </h2>
             <p className={styles.description}>
               La satisfacción de quienes vivieron la experiencia es una parte
               fundamental de mi trabajo.
@@ -29,10 +33,7 @@ export function Reviews() {
               {reviewsSummary.score.toFixed(1)}
             </div>
             <div className={styles.summaryDetails}>
-              <div
-                className={styles.stars}
-                aria-label="5 de 5 estrellas"
-              >
+              <div className={styles.stars} aria-label="5 de 5 estrellas">
                 ★★★★★
               </div>
               <p className={styles.reviewsCount}>

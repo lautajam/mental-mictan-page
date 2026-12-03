@@ -8,7 +8,11 @@ export function Companies() {
       <RevealWrapper>
         <div className="container" style={{ textAlign: "center" }}>
           <span className="eyebrow">Experiencia y confianza</span>
-          <h2 className={styles.heading}>Empresas que confiaron en mí</h2>
+          <h2 className={styles.heading}>
+            Empresas que{" "}
+            <br className="break-narrow" />
+            confiaron en mí
+          </h2>
         </div>
       </RevealWrapper>
 

@@ -21,13 +21,18 @@
 }
 
 .summary {
-  display: flex;
+  /* Big score on the left; stars over the review count on the right.
+     Text sizes use cqw so they grow and shrink with the card. */
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
-  justify-content: center;
-  gap: 22px;
+  justify-items: center;
+  gap: 8px;
   margin: 0 auto 42px;
-  padding: 24px;
-  max-width: 430px;
+  padding: 20px 12px;
+  /* As wide as one review card: three columns with 24px gaps */
+  width: calc((100% - 48px) / 3);
   background: var(--color-card);
   border: 1px solid var(--color-border);
   border-radius: 15px;
@@ -42,27 +47,33 @@
 
 .score {
   color: var(--color-white);
-  font-size: 48px;
+  font-size: min(27cqw, 96px);
   line-height: 1;
   font-weight: 800;
   letter-spacing: -0.06em;
 }
 
 .summaryDetails {
-  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
 }
 
 .stars {
   color: var(--color-stars);
-  font-size: 19px;
-  letter-spacing: 2px;
-  line-height: 1.4;
+  font-size: clamp(14px, 7cqw, 26px);
+  letter-spacing: 1px;
+  white-space: nowrap;
+  line-height: 1.2;
 }
 
 .reviewsCount {
   color: var(--color-muted);
-  font-size: 11px;
-  margin-top: 5px;
+  font-size: clamp(11px, 5cqw, 17px);
+  white-space: nowrap;
+  line-height: 1.2;
 }
 
 .googleMark {
@@ -70,9 +81,10 @@
   align-items: center;
   gap: 7px;
   color: #e8e4e3;
-  font-size: 12px;
+  font-size: clamp(12px, 5.5cqw, 19px);
+  white-space: nowrap;
   font-weight: 700;
-  margin-top: 6px;
+  line-height: 1.2;
 }
 
 .grid {
@@ -97,11 +109,9 @@
     justify-self: center;
     width: calc(50% - 12px);
   }
-}
 
-@media (max-width: 767px) {
   .summary {
-    max-width: 100%;
+    width: calc(50% - 12px);
   }
 }
 
@@ -112,15 +122,6 @@
 
   .description {
     margin-bottom: 30px;
-  }
-
-  .summary {
-    padding: 20px 15px;
-    gap: 16px;
-  }
-
-  .score {
-    font-size: 42px;
   }
 
   .grid {
@@ -140,6 +141,7 @@
 
   /* Score card matches the width of the review cards */
   .summary {
+    width: 100%;
     max-width: 340px;
   }
 }

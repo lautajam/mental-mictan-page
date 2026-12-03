@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { Button } from "@/components/ui/Button/Button";
 import styles from "./MindTrick.module.css";
 
 /*
@@ -49,14 +50,14 @@ export function MindTrick() {
         {step === "reveal" && "Tu carta desapareció."}
       </p>
 
-      <button
-        type="button"
+      <Button
+        size="sm"
         className={styles.button}
         disabled={step === "thinking"}
         onClick={() => setStep(step === "pick" ? "thinking" : "pick")}
       >
         {step === "reveal" ? "PROBAR OTRA VEZ" : "YA LA PENSÉ"}
-      </button>
+      </Button>
     </div>
   );
 }

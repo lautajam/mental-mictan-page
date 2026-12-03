@@ -34,8 +34,9 @@ export function Shows() {
 
         <div className={styles.bottom}>
           <p className={styles.bottomText}>
-            ¿No sabés cuál es la propuesta indicada para tu evento? Hablemos y
-            encontramos la mejor opción.
+            ¿No sabés cuál es la propuesta indicada para tu evento?
+            <br />
+            Hablemos y encontremos la mejor opción para vos.
           </p>
           <Button
             variant="primary"

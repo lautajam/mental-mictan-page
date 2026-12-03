@@ -37,7 +37,13 @@ export function ShowCard({ show }: ShowCardProps) {
           <h3 className={styles.title}>{show.title}</h3>
           <p className={styles.description}>{show.shortDescription}</p>
 
-          <Button variant="outline" size="sm" full onClick={() => setIsOpen(true)}>
+          <Button
+            variant="outline"
+            size="sm"
+            full
+            className={styles.moreButton}
+            onClick={() => setIsOpen(true)}
+          >
             MÁS INFORMACIÓN
           </Button>
         </div>

@@ -121,3 +121,14 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Line break that only applies on narrow screens (same width as the menu) */
+.break-narrow {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .break-narrow {
+    display: inline;
+  }
+}
