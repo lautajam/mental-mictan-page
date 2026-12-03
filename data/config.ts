@@ -15,6 +15,9 @@ import type { SiteConfig } from "@/types";
 export const siteConfig: SiteConfig = {
   siteName: "Mictan",
 
+  // Dirección del sitio (dominio), sin barra al final. La usa Google.
+  siteUrl: "https://mentalmictan.com.ar",
+
   // ----------------------------------------------------------
   //  NÚMERO DE WHATSAPP
   //  Código de país + código de área + número.

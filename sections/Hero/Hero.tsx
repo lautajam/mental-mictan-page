@@ -5,11 +5,9 @@ import { siteConfig } from "@/data/config";
 import { Button } from "@/components/ui/Button/Button";
 import styles from "./Hero.module.css";
 
-const HERO_BG = "/fotos/portada.png";
-
-export function Hero() {
+export function Hero({ background }: { background: string }) {
   const bgStyle = {
-    backgroundImage: `linear-gradient(rgba(8, 6, 6, 0.65), rgba(8, 6, 6, 0.80)), url("${HERO_BG}")`,
+    backgroundImage: `linear-gradient(rgba(8, 6, 6, 0.65), rgba(8, 6, 6, 0.80)), url("${background}")`,
   };
 
   return (
@@ -17,7 +15,11 @@ export function Hero() {
       <div className={styles.content}>
         <p className={styles.eyebrow}>Magia · Mentalismo</p>
 
-        <h1 className={styles.title}>Mictan</h1>
+        <h1 className={styles.title}>
+          Mictan
+          {/* Not visible: tells search engines and screen readers what Mictan does */}
+          <span className="sr-only">, mago y mentalista para eventos</span>
+        </h1>
 
         <p className={styles.subtitle}>Entretenimiento para tu evento</p>
 

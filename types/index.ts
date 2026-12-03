@@ -35,6 +35,7 @@ export interface GalleryImage {
 export interface SiteConfig {
   whatsappNumber: string;
   siteName: string;
+  siteUrl: string;
   googleReviewsUrl: string;
   zoneWhatsAppMessage: string;
   email: string;

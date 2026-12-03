@@ -2,7 +2,7 @@ FOTOS DEL SITIO
 ===============
 Para cambiar una foto, reemplazá el archivo por otro con el MISMO NOMBRE.
 
-portada.png        Fondo del inicio (horizontal, ~1600x900)
+portada.*          Fondo del inicio (horizontal, ~1600x900)
 retrato.*          Foto de "Sobre mí" (vertical, ~490x612). Puede ser .jpg, .jpeg, .png, .webp
 
 galeria/           Todas las imágenes de esta carpeta aparecen en la galería,
@@ -11,8 +11,7 @@ galeria/           Todas las imágenes de esta carpeta aparecen en la galería,
                    Para quitarla: borrala.
                    Formatos: jpg, jpeg, png, webp, avif, gif.
 
-Si cambiás la extensión de la portada (por ejemplo .png -> .jpg),
-hay que actualizar el nombre en el código (Hero.tsx).
+Para que el sitio cargue rápido, usá .jpg o .webp de menos de 300 KB.
 
 resenas/           Fotos de las personas de las reseñas (cuadradas, ~120x120).
                    La ruta de cada una se indica en data/reviews.ts.
