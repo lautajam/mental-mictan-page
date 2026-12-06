@@ -92,5 +92,5 @@ Para usar el dominio propio:
 
 1. Agregarlo en Vercel, en **Settings → Domains**.
 2. Si es un `.com.ar`, delegar el dominio desde [nic.ar](https://nic.ar) a los servidores DNS que indique Vercel.
-3. Confirmar que `siteUrl` en [`data/config.ts`](data/config.ts) coincida con el dominio.
+3. Confirmar que `siteUrl` en [`data/config.ts`](data/config.ts) coincida con el dominio principal (hoy, con `www`).
 4. Cargar el sitio en [Google Search Console](https://search.google.com/search-console) y enviar `sitemap.xml`.

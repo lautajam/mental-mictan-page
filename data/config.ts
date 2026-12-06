@@ -16,7 +16,7 @@ export const siteConfig: SiteConfig = {
   siteName: "Mictan",
 
   // Dirección del sitio (dominio), sin barra al final. La usa Google.
-  siteUrl: "https://mentalmictan.com.ar",
+  siteUrl: "https://www.mentalmictan.com.ar",
 
   // ----------------------------------------------------------
   //  NÚMERO DE WHATSAPP
