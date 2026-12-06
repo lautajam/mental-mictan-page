@@ -31,14 +31,6 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/" },
-  // Favicon: logo rojo y negro en navegadores con tema claro, logo blanco en los de tema oscuro
-  // (apple-icon.png sigue en app/ para la pantalla de inicio del iPhone)
-  icons: {
-    icon: [
-      { url: "/icono-tema-claro.svg", media: "(prefers-color-scheme: light)" },
-      { url: "/icono-tema-oscuro.svg", media: "(prefers-color-scheme: dark)" },
-    ],
-  },
   // Preview shown when the link is shared (image: app/opengraph-image.jpg)
   openGraph: {
     type: "website",
