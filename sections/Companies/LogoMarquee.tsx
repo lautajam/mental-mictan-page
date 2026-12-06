@@ -174,7 +174,7 @@ export function LogoMarquee() {
                 alt={copy === 0 ? company.name : ""}
                 width={0}
                 height={0}
-                sizes="170px"
+                sizes="200px"
                 draggable={false}
               />
             </div>

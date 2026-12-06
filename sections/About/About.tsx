@@ -6,7 +6,7 @@ import styles from "./About.module.css";
 const awards = [
   {
     title: "Campeón Nacional de Mentalismo",
-    detail: "Talento Mágico 2025, Buenos Aires",
+    detail: "Talento Mágico 2025, Buenos Aires.",
   },
   {
     title: "Creador de material mágico",
@@ -14,7 +14,7 @@ const awards = [
   },
   {
     title: "Docente de magia y mentalismo",
-    detail: "Biblioteca Popular Alberdi, Buenos Aires",
+    detail: "Biblioteca Popular Alberdi, Buenos Aires.",
   },
 ];
 
