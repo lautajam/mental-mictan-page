@@ -15,6 +15,8 @@ interface ShowCardProps {
 
 export function ShowCard({ show }: ShowCardProps) {
   const [isOpen, setIsOpen] = useState(false);
+  // Lets long titles with slashes ("Resto/Bar/Recepción") wrap after each "/"
+  const displayTitle = show.title.replaceAll("/", "/​");
 
   function handleHire() {
     setIsOpen(false);
@@ -34,7 +36,7 @@ export function ShowCard({ show }: ShowCardProps) {
           <span className={styles.number}>
             {show.number} / {show.label}
           </span>
-          <h3 className={styles.title}>{show.title}</h3>
+          <h3 className={styles.title}>{displayTitle}</h3>
           <p className={styles.description}>{show.shortDescription}</p>
 
           <Button
@@ -52,7 +54,7 @@ export function ShowCard({ show }: ShowCardProps) {
       <Modal
         isOpen={isOpen}
         onClose={() => setIsOpen(false)}
-        title={show.title}
+        title={displayTitle}
         titleIcon={<ShowIcon name={show.icon} className={styles.modalIcon} />}
         footer={
           <Button variant="primary" size="sm" onClick={handleHire}>

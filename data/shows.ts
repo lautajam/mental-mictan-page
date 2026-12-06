@@ -22,10 +22,10 @@ export const shows: Show[] = [
     slug: "recepcion",
     number: "02",
     label: "RECEPCIÓN",
-    title: "Magia para Restos, Bares y Recepciones",
+    title: "Magia de Resto/Bar/Recepción",
     icon: "bar",
     shortDescription:
-      "Voy de mesa en mesa o de grupo en grupo mientras tus invitados esperan, charlan o comen.",
+      "De mesa en mesa o de grupo en grupo mientras tus invitados esperan, charlan o comen.",
     longDescription: [
       "Magia de cerca que aparece entre los propios invitados, sin necesidad de escenario.",
       "Voy sorprendiendo a cada grupo sin cortar el ritmo ni las charlas del encuentro.",
@@ -57,7 +57,7 @@ export const shows: Show[] = [
     title: "Show Corporativo a Medida",
     icon: "corporate",
     shortDescription:
-      "Un show pensado para empresas, presentaciones de productos y fechas especiales.",
+      "Pensado para empresas, presentaciones de productos y fechas especiales.",
     longDescription: [
       "Para empresas y marcas que quieren sumar a su evento algo realmente diferente.",
       "Lo armo según su identidad, el objetivo del encuentro y el público que va a asistir.",
