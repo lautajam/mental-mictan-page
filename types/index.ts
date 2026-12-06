@@ -15,7 +15,6 @@ export interface Show {
 export interface Review {
   id: string;
   author: string;
-  photo?: string;
   rating: number;
   text: string;
 }

@@ -12,6 +12,3 @@ galeria/           Todas las imágenes de esta carpeta aparecen en la galería,
                    Formatos: jpg, jpeg, png, webp, avif, gif.
 
 Para que el sitio cargue rápido, usá .jpg o .webp de menos de 300 KB.
-
-resenas/           Fotos de las personas de las reseñas (cuadradas, ~120x120).
-                   La ruta de cada una se indica en data/reviews.ts.

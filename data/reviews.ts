@@ -3,33 +3,26 @@ import type { Review } from "@/types";
 /**
  * RESEÑAS
  * -------
- * photo: foto de la persona. Copiá la imagen a public/fotos/resenas/
- *        y poné acá la ruta, por ejemplo "/fotos/resenas/maria.jpg".
- *        (Mejor si es cuadrada, ~120x120 px). Si la dejás vacía ("")
- *        se muestra la inicial del nombre.
  * rating: cantidad de estrellas (1 a 5).
  */
 export const reviews: Review[] = [
   {
     id: "1",
-    author: "María González",
-    photo: "/fotos/resenas/resena-1.jpg",
+    author: "marta barbat",
     rating: 5,
-    text: "Una experiencia increíble. Mictan logró sorprender a todos los invitados y generar momentos de mucha participación. Fue uno de los grandes momentos del evento.",
+    text: "Increíble. Tuve la suerte de poder presenciar su acto de cerca, pero no hace falta acercarse para poder ver como atrapa al público. Realmente te hace creer en la magia.  Muy carismático con una dinámica actuación que te deja con ganas de más. Gran mentalista con un brillante futuro en la magia!.",
   },
   {
     id: "2",
-    author: "Julián Rodríguez",
-    photo: "/fotos/resenas/resena-2.jpg",
+    author: "Marcos Klz",
     rating: 5,
-    text: "Excelente show, muy profesional y entretenido. Supo conectar con el público desde el primer momento. Lo volveríamos a contratar sin dudarlo.",
+    text: "Un espectáculo increíble, de principio a fin. Una combinación de mentalismo y magia que te sorprende, te desconcierta y te deja pensando. Se nota el talento, la dedicación y la pasión detrás de cada presentación. ¡Lo recomiendo totalmente! Si tienen la oportunidad de verlo, no se lo pierdan.",
   },
-  {
+  { 
     id: "3",
-    author: "Lucía Fernández",
-    photo: "/fotos/resenas/resena-3.jpg",
+    author: "Guadalupe Buero",
     rating: 5,
-    text: "Muy recomendable. Una propuesta original, dinámica y diferente. Los invitados quedaron sorprendidos y todavía siguen hablando de algunos efectos.",
+    text: "ya fui a varios de sus shows y siempre me sorprendo. 10/10",
   },
 ];
 
