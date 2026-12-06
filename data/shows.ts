@@ -9,45 +9,45 @@ export const shows: Show[] = [
     title: "Show Central de Mentalismo",
     icon: "mentalism",
     shortDescription:
-      "Un espectáculo central que combina mentalismo y humor para convertir tu evento en una experiencia única.",
+      "El plato fuerte de tu evento: mentalismo y humor para todos tus invitados a la vez.",
     longDescription: [
-      "Un espectáculo central de mentalismo en el que los pensamientos, las decisiones y las percepciones se convierten en protagonistas.",
-      "A través de experiencias sorprendentes, participación del público y momentos de humor, el espectáculo propone una experiencia diferente para todos los invitados.",
+      "Un show donde tus pensamientos y decisiones son los grandes protagonistas.",
+      "Con momentos de sorpresa y participación, tus invitados viven algo diferente.",
     ],
     idealFor:
-      "Salones, escenarios, fiestas y eventos que necesitan un espectáculo central para todos los asistentes.",
+      "Salones, escenarios y fiestas donde todos miran juntos.",
   },
   {
     id: "2",
     slug: "recepcion",
     number: "02",
     label: "RECEPCIÓN",
-    title: "Recepción y Resto / Bar",
+    title: "Magia para Restos, Bares y Recepciones",
     icon: "bar",
     shortDescription:
-      "Magia de cerca para entretener a tus invitados mientras esperan, conversan o disfrutan de la celebración.",
+      "Voy de mesa en mesa o de grupo en grupo mientras tus invitados esperan, charlan o comen.",
     longDescription: [
-      "Una propuesta de magia de cerca para sorprender y entretener a los invitados durante los momentos de recepción, espera o encuentro.",
-      "La magia sucede entre los propios asistentes: puede realizarse mesa por mesa o de pie, interactuando con distintos grupos de personas.",
+      "Magia de cerca que aparece entre los propios invitados, sin necesidad de escenario.",
+      "Voy sorprendiendo a cada grupo sin cortar el ritmo ni las charlas del encuentro.",
     ],
     idealFor:
-      "Recepciones, restaurantes, bares, cenas y eventos sociales en los que se busca entretenimiento cercano y espontáneo.",
+      "Restaurantes, bares, recepciones, cenas y eventos sociales.",
   },
   {
     id: "3",
     slug: "close-up",
     number: "03",
     label: "CLOSE-UP",
-    title: "Show de Magia Close-Up",
+    title: "Show de Magia de cerca (Close-Up)",
     icon: "cards",
     shortDescription:
-      "Magia y mentalismo a centímetros de los ojos de los espectadores, con participación directa del público.",
+      "Magia y mentalismo a centímetros de los ojos, para un grupo reunido alrededor de la mesa.",
     longDescription: [
-      "Una experiencia de magia y mentalismo a corta distancia, donde los efectos suceden prácticamente en las manos de los espectadores.",
-      "La cercanía permite una participación constante del público y genera momentos de sorpresa compartidos entre los invitados.",
+      "Todos se juntan alrededor y los efectos suceden prácticamente en sus propias manos.",
+      "La cercanía hace que participen todo el tiempo y compartan juntos cada sorpresa.",
     ],
     idealFor:
-      "Reuniones privadas, celebraciones pequeñas, encuentros sociales y eventos donde la interacción es protagonista.",
+      "Reuniones privadas y celebraciones con pocos invitados.",
   },
   {
     id: "4",
@@ -57,12 +57,12 @@ export const shows: Show[] = [
     title: "Show Corporativo a Medida",
     icon: "corporate",
     shortDescription:
-      "Una propuesta pensada a medida para empresas, presentaciones de productos y acontecimientos especiales.",
+      "Un show pensado para empresas, presentaciones de productos y fechas especiales.",
     longDescription: [
-      "Una propuesta artística pensada para empresas y marcas que buscan incorporar una experiencia diferente a sus eventos.",
-      "El espectáculo puede pensarse a medida teniendo en cuenta la identidad de la empresa, el objetivo del encuentro y el tipo de público. También puede acompañar lanzamientos, presentaciones y celebraciones institucionales.",
+      "Para empresas y marcas que quieren sumar a su evento algo realmente diferente.",
+      "Lo armo según su identidad, el objetivo del encuentro y el público que va a asistir.",
     ],
     idealFor:
-      "Eventos empresariales, presentaciones de productos, aniversarios corporativos y encuentros institucionales.",
+      "Lanzamientos, aniversarios y encuentros institucionales.",
   },
 ];

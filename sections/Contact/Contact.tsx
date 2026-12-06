@@ -9,6 +9,7 @@ import styles from "./Contact.module.css";
 
 const eventTypes = [
   "Cumpleaños",
+  "Casamiento",
   "Recepción / Bar",
   "Evento empresarial",
   "Evento privado",
@@ -44,11 +45,10 @@ export function Contact() {
       <div className="container">
         <RevealWrapper>
           <div style={{ textAlign: "center" }}>
-            <span className="eyebrow">Hablemos</span>
+            <span className="eyebrow">Contacto</span>
             <h2 className={styles.heading}>¿Tenés un evento?</h2>
             <p className={styles.description}>
-              Contame un poco sobre tu propuesta y me pondré en contacto con vos
-              para conversar sobre los detalles.
+              Contame sobre tu evento y te escribo para charlar los detalles.
             </p>
           </div>
         </RevealWrapper>
@@ -128,7 +128,7 @@ export function Contact() {
 
             <div className={styles.fieldFull}>
               <label htmlFor="mensaje" className={styles.label}>
-                Contame sobre tu propuesta *
+                Contame sobre tu evento *
               </label>
               <textarea
                 id="mensaje"
@@ -148,8 +148,7 @@ export function Contact() {
             </div>
 
             <p className={styles.note}>
-              Al continuar, se abrirá WhatsApp con tu consulta preparada para
-              enviar.
+              Al enviar, se abre WhatsApp con tu consulta lista.
             </p>
           </form>
         </div>

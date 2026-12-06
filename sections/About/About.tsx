@@ -1,10 +1,11 @@
+import Image from "next/image";
 import { findPhoto } from "@/lib/photos";
 import { RevealWrapper } from "@/components/ui/RevealWrapper/RevealWrapper";
 import styles from "./About.module.css";
 
 const awards = [
   {
-    title: "Campeón nacional de Mentalismo",
+    title: "Campeón Nacional de Mentalismo",
     detail: "Talento Mágico 2025, Buenos Aires",
   },
   {
@@ -27,10 +28,13 @@ export function About() {
         <div className={styles.grid}>
           <RevealWrapper>
           <div className={styles.portraitWrap}>
-            <img
+            <Image
               className={styles.portrait}
               src={PORTRAIT_SRC}
               alt="Mictan realizando su show de mentalismo"
+              width={490}
+              height={612}
+              sizes="(max-width: 575px) 90vw, (max-width: 991px) 420px, 490px"
             />
           </div>
           </RevealWrapper>
@@ -44,31 +48,26 @@ export function About() {
             <span className={styles.role}>Mago &amp; mentalista</span>
 
             <p className={styles.leadCopy}>
-              Lautaro J. A. Merino, conocido artísticamente como Mictan, cuenta
-              con más de 10 años de trayectoria en el mundo de la magia y más de
-              9 años de especialización en mentalismo.
+              Me llamo Lautaro J. A. Merino, pero todos me dicen Mictan. Soy
+              mago, más precisamente mentalista, y llevo más de 10 años
+              sorprendiendo gente, 9 de ellos leyendo mentes.
             </p>
 
             <p className={styles.bodyCopy}>
-              Su propuesta artística combina misterio, ilusionismo y humor en
-              espectáculos participativos, donde la interacción con el público y
-              una cuidada puesta en escena dan vida a experiencias que desafían
-              la lógica y despiertan el asombro.
+              Mis shows se hacen con el público. Voy a leer lo que pensás,
+              anticipar lo que elegís y hacerte reír en el medio.
             </p>
 
             <p className={styles.bodyCopy}>
-              A lo largo de su carrera se ha presentado en teatros, salas y
-              espacios culturales como El Bar Mágico, Espacio García, Dei
-              Quaranta, Puerta Medrano y El Vitral, además de participar en
-              numerosos eventos privados.
+              Llevé mis shows a teatros y salas de Buenos Aires como El Bar
+              Mágico, Dei Quaranta y El Vitral, entre otras, y a eventos
+              privados de todo tipo.
             </p>
 
             <p className={styles.bodyCopy}>
-              Su estilo se caracteriza por un mentalismo contemporáneo, directo
-              y dinámico, que combina técnica, presencia escénica y sensibilidad
-              artística. Cada presentación se adapta al espacio y al público,
-              buscando crear un clima de misterio, sorpresa y entretenimiento de
-              principio a fin.
+              Mi estilo es un mentalismo contemporáneo, directo y dinámico.
+              Adapto cada presentación al espacio y al público para crear un
+              clima de misterio y sorpresa de principio a fin.
             </p>
 
             <div className={styles.awards} id="trayectoria">

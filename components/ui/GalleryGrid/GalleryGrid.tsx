@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useState } from "react";
+import Image from "next/image";
 import { Lightbox } from "./Lightbox";
 import type { GalleryImage } from "@/types";
 import styles from "./GalleryGrid.module.css";
@@ -24,7 +25,12 @@ export function GalleryGrid({ images }: GalleryGridProps) {
             onClick={() => setSelected(i)}
             aria-label={`Ver foto: ${image.alt}`}
           >
-            <img src={image.src} alt={image.alt} loading="lazy" />
+            <Image
+              src={image.src}
+              alt={image.alt}
+              fill
+              sizes="(max-width: 767px) 50vw, (max-width: 991px) 34vw, 26vw"
+            />
           </button>
         ))}
       </div>

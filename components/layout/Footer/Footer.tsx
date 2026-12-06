@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/Button/Button";
 import { ShowIcon } from "@/components/ui/ShowIcon/ShowIcon";
@@ -57,11 +57,20 @@ export function Footer() {
   // Which popup is open (only reachable on narrow screens)
   const [popup, setPopup] = useState<"zone" | "trick" | null>(null);
   const closePopup = useCallback(() => setPopup(null), []);
+  // The page is built with 2026; the browser then shows the current year
+  const year = useSyncExternalStore(
+    () => () => {},
+    () => new Date().getFullYear(),
+    () => 2026
+  );
+
+  const copiedTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
   function copyEmail() {
     navigator.clipboard?.writeText(siteConfig.email).then(() => {
       setCopied(true);
-      setTimeout(() => setCopied(false), 4000);
+      clearTimeout(copiedTimer.current);
+      copiedTimer.current = setTimeout(() => setCopied(false), 4000);
     });
   }
 
@@ -139,10 +148,6 @@ export function Footer() {
                 </a>
               </li>
             </ul>
-            {/* mailto: does nothing without a mail app, so also copy the address */}
-            <p className={styles.copied} aria-live="polite">
-              {copied ? `Mail copiado: ${siteConfig.email}` : ""}
-            </p>
           </div>
 
           {/* Pantallas angostas: botones que abren la zona y el truco */}
@@ -164,11 +169,21 @@ export function Footer() {
 
         <div className={styles.bottom}>
           <p className={styles.copyright}>
-            © 2026 <strong>MICTAN</strong> · Mago &amp; Mentalista.
+            © {year} <strong>MICTAN</strong> · Mago &amp; Mentalista.
             <br />
             Todos los derechos reservados.
           </p>
         </div>
+      </div>
+
+      {/* mailto: does nothing without a mail app, so the address is also copied
+          and this alert confirms it (same on desktop and phones) */}
+      <div className={styles.toastArea} role="status" aria-live="polite">
+        {copied && (
+          <p className={styles.toast}>
+            <span aria-hidden="true">✓</span> Mail copiado: {siteConfig.email}
+          </p>
+        )}
       </div>
 
       <Modal

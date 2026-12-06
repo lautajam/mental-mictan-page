@@ -93,8 +93,8 @@
   right: 0;
   text-align: center;
   color: #c9c2c1;
-  font-size: 9px;
-  letter-spacing: 0.25em;
+  font-size: 11px;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   text-decoration: none;
   white-space: nowrap;
@@ -116,7 +116,7 @@
   }
 
   .eyebrow {
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.25em;
   }
 

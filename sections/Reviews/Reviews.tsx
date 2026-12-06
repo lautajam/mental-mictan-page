@@ -18,8 +18,7 @@ export function Reviews() {
               de clientes
             </h2>
             <p className={styles.description}>
-              La satisfacción de quienes vivieron la experiencia es una parte
-              fundamental de mi trabajo.
+              Esto dicen después del show.
             </p>
           </div>
         </RevealWrapper>

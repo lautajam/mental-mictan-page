@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { companies } from "@/data/companies";
 import styles from "./Companies.module.css";
 
@@ -168,9 +169,12 @@ export function LogoMarquee() {
               className={styles.logo}
               aria-hidden={copy > 0 ? "true" : undefined}
             >
-              <img
+              <Image
                 src={company.logo}
                 alt={copy === 0 ? company.name : ""}
+                width={0}
+                height={0}
+                sizes="170px"
                 draggable={false}
               />
             </div>

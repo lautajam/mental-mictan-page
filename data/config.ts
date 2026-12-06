@@ -71,6 +71,6 @@ export const siteConfig: SiteConfig = {
 *Tipo de evento:* {evento}
 *Fecha:* {fecha}
 
-*Detalles de la propuesta:*
+*Detalles del evento:*
 {mensaje}`,
 };

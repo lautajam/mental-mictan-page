@@ -21,6 +21,7 @@
 .portrait {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 490 / 612;
   object-fit: cover;
   /* Encuadre dentro del marco: 0% = muestra más la parte de arriba (la foto "baja"),

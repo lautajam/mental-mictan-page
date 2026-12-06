@@ -79,6 +79,10 @@ export function Lightbox({ images, index, onChange, onClose }: LightboxProps) {
         else prev();
       }}
     >
+      {/* Plain <img> on purpose: the full-screen viewer shows the original photo
+          right away (already loaded by the gallery), with no resizing delay or
+          layout jump. Photos have different proportions, so it sizes itself. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
       <img key={image.src} src={image.src} alt={image.alt} className={styles.photo} />
 
       <button

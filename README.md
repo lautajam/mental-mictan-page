@@ -4,7 +4,7 @@ Landing page para **Mictan**, mago y mentalista. Muestra sus shows, trayectoria,
 
 ## Stack
 
-- **Next.js 15** — App Router, Server + Client Components
+- **Next.js 16** — App Router, Server + Client Components
 - **TypeScript**
 - **CSS Modules** + CSS custom properties (tokens de diseño)
 - **Playfair Display** (títulos) + **Inter** (cuerpo) vía `next/font`

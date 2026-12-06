@@ -14,7 +14,7 @@ export function Gallery() {
             <span className="eyebrow">En escena</span>
             <h2 className={styles.heading}>Galería</h2>
             <p className={styles.description}>
-              Algunos momentos de mis presentaciones, espectáculos y encuentros
+              Algunos momentos de mis presentaciones, shows y encuentros
               con el público.
             </p>
           </div>
