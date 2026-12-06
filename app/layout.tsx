@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import { siteConfig } from "@/data/config";
+import { AnchorLinks } from "@/components/layout/AnchorLinks/AnchorLinks";
 import { Splash } from "@/components/layout/Splash/Splash";
 import "./globals.css";
 
@@ -30,6 +31,14 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/" },
+  // Favicon: logo rojo y negro en navegadores con tema claro, logo blanco en los de tema oscuro
+  // (apple-icon.png sigue en app/ para la pantalla de inicio del iPhone)
+  icons: {
+    icon: [
+      { url: "/icono-tema-claro.svg", media: "(prefers-color-scheme: light)" },
+      { url: "/icono-tema-oscuro.svg", media: "(prefers-color-scheme: dark)" },
+    ],
+  },
   // Preview shown when the link is shared (image: app/opengraph-image.jpg)
   openGraph: {
     type: "website",
@@ -51,6 +60,7 @@ export default function RootLayout({
     <html lang="es" className={`${inter.variable} ${playfair.variable}`}>
       <body>
         <Splash />
+        <AnchorLinks />
         {children}
       </body>
     </html>
