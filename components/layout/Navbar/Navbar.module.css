@@ -45,6 +45,7 @@
 }
 
 .link {
+  position: relative;
   color: #c9c2c1;
   font-size: 12px;
   font-weight: 600;
@@ -52,7 +53,31 @@
   white-space: nowrap;
 }
 
-.link:hover {
+/* Section you are in: gold with an underline.
+   Hovering any link (even this one) turns it red, so you see what you will pick. */
+.link.active {
+  color: var(--color-gold);
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transition: transform 0.25s;
+}
+
+.link.active::after {
+  transform: scaleX(1);
+}
+
+.link:hover,
+.link.active:hover {
   color: var(--color-accent);
 }
 
@@ -120,7 +145,12 @@
   transition: color 0.2s;
 }
 
-.mobileLink:hover {
+.mobileLink.active {
+  color: var(--color-gold);
+}
+
+.mobileLink:hover,
+.mobileLink.active:hover {
   color: var(--color-accent);
 }
 
