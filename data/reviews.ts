@@ -29,7 +29,4 @@ export const reviews: Review[] = [
 export const reviewsSummary = {
   // Puntaje que aparece grande arriba (ej: 5.0)
   score: 5.0,
-  // Número que aparece como "+N reseñas" (no hace falta que coincida
-  // con la cantidad de cards que se muestran)
-  total: 50,
 };

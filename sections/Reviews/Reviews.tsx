@@ -36,9 +36,6 @@ export function Reviews() {
               <div className={styles.stars} aria-label="5 de 5 estrellas">
                 ★★★★★
               </div>
-              <p className={styles.reviewsCount}>
-                +{reviewsSummary.total} reseñas
-              </p>
               <div className={styles.googleMark}>
                 <span>En Google</span>
               </div>

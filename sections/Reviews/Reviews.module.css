@@ -21,7 +21,7 @@
 }
 
 .summary {
-  /* Big score on the left; stars over the review count on the right.
+  /* Big score on the left; stars over "En Google" on the right.
      Text sizes use cqw so they grow and shrink with the card. */
   container-type: inline-size;
   display: grid;
@@ -65,13 +65,6 @@
   color: var(--color-stars);
   font-size: clamp(14px, 7cqw, 26px);
   letter-spacing: 1px;
-  white-space: nowrap;
-  line-height: 1.2;
-}
-
-.reviewsCount {
-  color: var(--color-muted);
-  font-size: clamp(11px, 5cqw, 17px);
   white-space: nowrap;
   line-height: 1.2;
 }
