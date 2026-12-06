@@ -1,0 +1,86 @@
+/* Todo dura 2 segundos (los tiempos de logoParts se achican con calc):
+   0 – 0.9    las piezas del logo se arman desde las dos puntas
+   0.51 – 1.31 brilla
+   0.94 – 2 las piezas se desarman: primero el cerebro, al final las letras MICTAN
+   1.7 – 2 el fondo negro se desvanece y deja ver la página */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: splashGone 0.01s linear 2s forwards;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  background: var(--color-bg);
+  animation: backdropOut 0.3s ease 1.7s forwards;
+}
+
+.logo {
+  display: block;
+  width: min(60vw, 352px);
+  height: auto;
+  overflow: visible;
+  /* The logo glows once it is assembled, then the glow goes away */
+  animation: splashGlow 0.8s ease 0.51s both;
+}
+
+/* Each piece of the logo pops in on its own, in the order set in logoParts.ts */
+.part {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: splashPart 0.44s cubic-bezier(0.2, 0.9, 0.3, 1.15) calc(var(--delay) * 0.9) both,
+    splashPartOut 0.44s cubic-bezier(0.2, 0.9, 0.3, 1.15) calc(0.94s + var(--out) * 0.9) forwards;
+}
+
+@keyframes splashPart {
+  from {
+    opacity: 0;
+    transform: translateY(var(--dy)) scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes splashGlow {
+  0% {
+    filter: drop-shadow(0 0 0 rgba(196, 147, 63, 0));
+  }
+  45% {
+    filter: drop-shadow(0 0 18px rgba(196, 147, 63, 0.6));
+  }
+  100% {
+    filter: drop-shadow(0 0 0 rgba(196, 147, 63, 0));
+  }
+}
+
+@keyframes splashPartOut {
+  to {
+    opacity: 0;
+    transform: translateY(var(--dy)) scale(0.7);
+  }
+}
+
+@keyframes backdropOut {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes splashGone {
+  to {
+    visibility: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash {
+    display: none;
+  }
+}

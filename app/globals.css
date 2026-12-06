@@ -4,6 +4,11 @@
    To retheme: edit this block only.
    ============================================================ */
 :root {
+  /* Time the logo splash stays before the hero texts start (see Splash.module.css) */
+  --splash: 1.8s;
+  /* Moment when the entry animation ends and the navbar logo appears */
+  --splash-land: 1.9s;
+
   /* Colors — theatrical mystery palette */
   --color-bg: #0e0c0c;
   --color-bg-footer: #090707;
@@ -110,6 +115,11 @@ a {
    REDUCED MOTION
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
+  :root {
+    --splash: 0s;
+    --splash-land: 0s;
+  }
+
   html {
     scroll-behavior: auto;
   }
