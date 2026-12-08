@@ -70,7 +70,7 @@ export function About() {
               clima de misterio y sorpresa de principio a fin.
             </p>
 
-            <div className={styles.awards} id="trayectoria">
+            <div className={styles.awards} id="trayectoria" data-nosnippet>
               {awards.map((award) => (
                 <div key={award.title} className={styles.award}>
                   <strong>{award.title}</strong>
